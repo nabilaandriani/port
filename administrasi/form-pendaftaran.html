@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Data Siswa</title>
+    <link rel="stylesheet" href="/administrasi/css/tabel.css" />
+    <link rel="stylesheet" href="/administrasi/css/form-pendaftaran.css" />
+  </head>
+  <body>
+    <header>
+      <div class="header-left">
+        <span><img src="assets/icon_avatar.png" class="icon" alt="" /></span>
+        <h3>Hello</h3>
+      </div>
+      <button
+        class="logout"
+        type="button"
+        onclick="window.location.href = 'login.html'"
+      >
+        KELUAR
+      </button>
+    </header>
+
+    <div class="container">
+      <aside class="sidebar">
+        <ul>
+          <li class="title"><a href="tabel.html" class="inactive">Data Siswa</a></li>
+          <li class="title"><a href="#" class="active">Formulir Pendaftaran</a></li>
+        </ul>
+      </aside>
+
+      <main class="content">
+        <div class="container-pendaftaran">
+          <form action="" class="d-flex flex-column gap-10">
+            <div class="d-flex gap-10">
+              <label for="">Nama Lengkap</label>
+              <input type="text" class="flex-1" />
+            </div>
+            <div class="d-flex gap-10">
+              <label for="">Tanggal Lahir</label>
+              <input type="date" class="flex-1" />
+            </div>
+            <div class="d-flex gap-10">
+              <div class="d-flex flex-1 gap-10">
+                <label for="">Asal Sekolah</label>
+                <input type="text" class="flex-1" />
+              </div>
+              <div class="d-flex flex-1 gap-10">
+                <label for="">Kelas</label>
+                <input type="text" class="flex-1" />
+              </div>
+            </div>
+            <div class="d-flex gap-10">
+              <label for="">Alamat</label>
+              <input type="text" class="flex-1" />
+            </div>
+            <div class="d-flex gap-10">
+              <label for="">No Telepon</label>
+              <input type="number" class="flex-1" />
+            </div>
+            <div class="d-flex gap-10">
+              <label for="">Nama Orang Tua</label>
+              <input type="text" class="flex-1" />
+            </div>
+            <div class="d-flex gap-10">
+              <label for="">Pekerjaan Orang Tua</label>
+              <input type="text" class="flex-1" />
+            </div>
+            <div class="d-flex gap-10">
+              <label for="">Program Kursus</label>
+              <input type="text" class="flex-1" />
+            </div>
+            <div class="d-flex gap-10">
+              <label for="">Hari Kursus</label>
+              <div class="d-flex flex-1 gap-10">
+                <div>
+                  <input type="checkbox" />
+                  <label for="" class="flex-1 label-checkbox"
+                    >Senin & Kamis</label
+                  >
+                </div>
+                <div>
+                  <input type="checkbox" />
+                  <label for="" class="flex-1 label-checkbox"
+                    >Selasa & Jumat</label
+                  >
+                </div>
+                <div>
+                  <input type="checkbox" />
+                  <label for="" class="flex-1 label-checkbox"
+                    >Rabu & Sabtu</label
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="d-flex gap-10">
+              <label for="">Waktu Kursus</label>
+
+              <div class="d-flex flex-1 gap-10">
+                <div>
+                  <input type="checkbox" />
+                  <label for="" class="flex-1 label-checkbox"
+                    >14.00 - 15.30</label
+                  >
+                </div>
+                <div>
+                  <input type="checkbox" />
+                  <label for="" class="flex-1 label-checkbox"
+                    >16.00 - 17.30</label
+                  >
+                </div>
+                <div>
+                  <input type="checkbox" />
+                  <label for="" class="flex-1 label-checkbox"
+                    >19.00 - 20.30</label
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="d-flex flex-end">
+              <button class="submit">Submit</button>
+            </div>
+          </form>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>

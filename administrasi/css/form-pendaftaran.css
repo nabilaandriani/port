@@ -1,0 +1,39 @@
+.d-flex{
+    display: flex;
+    justify-content: space-between;
+}
+
+.flex-1{
+    flex: 1;
+}
+
+.gap-10{
+    gap: 10px;
+}
+
+label{
+    width: 150px;
+}
+
+.label-checkbox{
+    display: inline-block;
+    width: 250px;
+}
+
+.flex-column{
+    flex-direction: column;
+}
+
+.flex-end{
+    justify-content: flex-end;
+}
+
+.submit{
+    width: 100px;
+    padding: 10px;
+
+}
+
+input{
+    padding: 5px 10px;
+}

@@ -1,0 +1,181 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: whitesmoke;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #ffffff;
+  padding: 15px 30px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.header-left h3 {
+  margin: 0; 
+}
+
+.logout {
+  padding: 8px 16px;
+  border: none;
+  background-color: #e74c3c;
+  color: white;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.logout:hover {
+  background-color: #c0392b;
+}
+
+.container {
+  display: flex;
+  height: 100%;
+  margin-top: 20px;
+}
+
+.sidebar {
+  width: 220px;
+  background-color: white;
+  border-right: 1px solid whitesmoke;
+  margin-top: -20px;
+  box-shadow: 0 2px 3px rgba(0, 0, 0, 0.1);
+}
+
+.sidebar ul {
+  list-style: none;
+  background-color: white;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  margin-top: 20px;
+}
+
+li a {
+  display: block;
+  color: black;
+  padding: 8px 16px;
+  text-decoration: none;
+}
+
+li a:hover {
+  background-color: #555555;
+  color: white;
+}
+
+.sidebar .title {
+  font-weight: 500;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.active {
+  background-color: rgb(236, 236, 236);
+  color: black;
+}
+
+.content {
+  flex: 1;
+  padding: 30px;
+}
+
+.tabel {
+  background-color: white;
+  padding: 25px;
+  border-radius: 8px;
+}
+
+.tabel h2 {
+  margin-bottom: 20px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+thead th {
+  text-align: center;
+}
+
+th,
+td {
+  padding: 14px;
+  border-bottom: 1px solid #eaeaea;
+  text-align: left;
+  text-align: center;
+}
+
+th {
+  background-color: #f5f5f5;
+}
+
+tbody tr:hover {
+  background-color: #f9f9f9;
+}
+
+.input {
+  border: none;
+  width: auto;
+  padding: 0 20px;
+  height: 35px;
+  border-radius: 10px;
+  color: white;
+  background-color: rgb(67, 67, 173);
+  cursor: pointer;
+  margin-bottom: 20px;
+  cursor: pointer;
+}
+
+.input:hover {
+  background-color: rgba(67, 67, 173, 0.854);
+  color: white;
+}
+
+.edit {
+  border: none;
+  width: 80%;
+  height: 30px;
+  border-radius: 10px;
+  color: white;
+  background-color: orange;
+  cursor: pointer;
+}
+
+.edit:hover {
+  background-color: rgba(255, 166, 0, 0.842);
+}
+
+.delete {
+  margin-top: 10px;
+  border: none;
+  width: 80%;
+  height: 30px;
+  border-radius: 10px;
+  color: white;
+  background-color: red;
+  cursor: pointer;
+}
+
+.delete:hover {
+  background-color: rgba(255, 0, 0, 0.79);
+}
+
+.icon {
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+}
